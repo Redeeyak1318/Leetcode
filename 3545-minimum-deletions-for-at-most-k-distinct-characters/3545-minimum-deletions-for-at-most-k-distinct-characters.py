@@ -1,5 +1,10 @@
-class Solution:
-    def minDeletion(self, s: str, k: int) -> int:
+class Solution(object):
+    def minDeletion(self, s, k):
+        """
+        :type s: str
+        :type k: int
+        :rtype: int
+        """
         freq = {}
 
         for ch in s:
