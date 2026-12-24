@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/Redeeyak1318/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/Redeeyak1318/Leetcode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/Redeeyak1318/Leetcode/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Redeeyak1318/Leetcode/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Redeeyak1318/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Redeeyak1318/Leetcode/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Redeeyak1318/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -453,4 +454,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Redeeyak1318/Leetcode/tree/master/1201-ugly-number-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Redeeyak1318/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
